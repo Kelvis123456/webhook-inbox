@@ -3,10 +3,20 @@
 # revisa cuando las suba el CLI de Nest.
 [[IgnoredVulns]]
 id = "GHSA-3g3m-2fjr-6pw4"
-ignoreUntil = 2026-12-15
+ignoreUntil = 2027-02-14
 reason = "glob solo dentro de las herramientas de desarrollo, no está en dist/"
 
 [[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
-ignoreUntil = 2026-12-15
+ignoreUntil = 2027-02-14
 reason = "minimatch solo dentro de las herramientas de desarrollo, no está en dist/"
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+ignoreUntil = 2027-02-14
+reason = "glob only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-02-14
+reason = "minimatch only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
